@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Job Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Job Board</h1>
+  </header>
+
+  <main>
+    <section id="post-job">
+      <h2>Post a Job</h2>
+      <form id="job-form">
+        <label for="title">Job Title</label>
+        <input type="text" id="title" name="title" required />
+
+        <label for="company">Company</label>
+        <input type="text" id="company" name="company" required />
+
+        <label for="location">Location</label>
+        <input type="text" id="location" name="location" required />
+
+        <label for="type">Job Type</label>
+        <select id="type" name="type" required>
+          <option value="">Select type</option>
+          <option value="Full-time">Full-time</option>
+          <option value="Part-time">Part-time</option>
+          <option value="Contract">Contract</option>
+          <option value="Internship">Internship</option>
+        </select>
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="5" required></textarea>
+
+        <button type="submit">Post Job</button>
+      </form>
+    </section>
+
+    <section id="job-listings">
+      <h2>Job Listings</h2>
+      <input type="text" id="search" placeholder="Search jobs..." />
+      <div id="jobs-container"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
